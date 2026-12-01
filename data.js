@@ -1,4 +1,4 @@
-window.lastUpdated = "11/7/2026, 12:57:00 PM";
+window.lastUpdated = "12/1/2026, 11:51:48 AM";
 window.appsData = [
   {
     "id": "vibraant",
@@ -223,16 +223,11 @@ window.appsData = [
       "Popular"
     ],
     "iconUrl": "https://i.ibb.co/v6q9k0jP/x.jpg",
-    "downloadUrl": "https://vplink.in/infinity",
+    "downloadUrl": "https://arolinks.com/infinityas",
     "description": "AS Multiverse Infinity is the ultimate all-in-one educational platform giving students unlimited access to premium content from India's top educators. With 400,000+ downloads, it's one of India's most trusted free educational app hubs — covering JEE, NEET, UPSC, SSC, Banking and Board exam preparation.",
-    "features": [
-      "Unlimited educational content",
-      "400K+ downloads — student trusted",
-      "JEE, NEET, UPSC, SSC & Banking",
-      "Video lectures, notes & test series",
-      "All premium apps under one roof",
-      "No subscription or login needed"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "AS Multiverse Infinity v1.02.7 — 400K+ Downloads, Free Educational App Hub 2026",
     "seoKeywords": "as multiverse infinity, asmultiverse infinity app, as multiverse infinity download, as multiverse infinity mod apk, as multiverse all apps free, asmultiverse free app 2026, as multiverse premium unlocked",
     "seoDesc": "Download AS Multiverse Infinity v1.02.7 — the ultimate free educational platform with 400K+ downloads. Access JEE, NEET, SSC, Banking & UPSC content from top educators. Completely free on asmultiverse.in."
@@ -248,16 +243,11 @@ window.appsData = [
       "Popular"
     ],
     "iconUrl": "https://play-lh.googleusercontent.com/gXJLTDIvxXTK6uKl2e3Od_zmrlEul1CbkgxWxjbGeDzLl4EMFsdfER2VEgqAue2v1TE=w240-h480-rw",
-    "downloadUrl": "https://vplink.in/Qd1K",
+    "downloadUrl": "https://arolinks.com/ALAMARY",
     "description": "Tired of oversleeping? Download Alarmy Mod APK v25.43.1 with all Premium Features unlocked for free. Complete fun missions to wake up — including Math, Photo, Barcode & QR challenges. The world's most annoying alarm clock — now fully unlocked!",
-    "features": [
-      "Math problem missions to turn off alarm",
-      "Photo mission — take a specific photo",
-      "Barcode & QR code scanning missions",
-      "Sleep tracking & analysis",
-      "All premium features unlocked",
-      "No ads — fully ad-free"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Alarmy Mod APK v25.43.1 (Premium Unlocked, No Ads) Free Download 2026",
     "seoKeywords": "Alarmy mod apk, Alarmy premium unlocked, Alarmy mod version 2026, Alarmy free download, Alarmy android mod, Alarmy wake up challenges, alarm clock mod apk, Alarmy photo mission mod, Math alarm mod apk, sleep if you can mod, Alarmy no ads, best alarm app mod android",
     "seoDesc": "Download Alarmy Mod APK v25.43.1 — world's most annoying alarm with all premium missions unlocked for free. Math, Photo & QR missions to make sure you wake up. No ads. Download now on As Multiverse!"
@@ -274,16 +264,11 @@ window.appsData = [
       "Educational"
     ],
     "iconUrl": "https://i.postimg.cc/wv3XtmG8/20260217-013950.jpg",
-    "downloadUrl": "https://vplink.in/utkarsh",
+    "downloadUrl": "https://arolinks.com/uktc",
     "description": "Utkarsh Classes is India's leading platform for affordable sarkari exam preparation — covering Rajasthan, State & Central Government exams. Get structured courses, live classes, test series and exam-focused content from Utkarsh's expert faculty — now fully unlocked.",
-    "features": [
-      "Rajasthan & Central Govt exam prep",
-      "Live classes & recorded lectures",
-      "Structured course plans",
-      "Test series with detailed solutions",
-      "Expert faculty guidance",
-      "All premium content unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Utkarsh Classes Mod APK v2.21.6 (Premium Unlocked) — Sarkari Exam Prep Free 2026",
     "seoKeywords": "utkarsh classes mod apk, utkarsh classes premium unlocked, utkarsh classes free download, utkarsh classes app, utkarsh sarkari exam, utkarsh rajasthan exam, utkarsh govt exam prep free, UTK mod apk 2026",
     "seoDesc": "Download Utkarsh Classes Mod APK v2.21.6 — India's top platform for sarkari exam preparation. Access live classes, test series & structured courses for Rajasthan & Central Govt exams. Free on As Multiverse."
@@ -326,16 +311,11 @@ window.appsData = [
       "Educational"
     ],
     "iconUrl": "https://i.ibb.co/0y74Ks8X/x.jpg",
-    "downloadUrl": "https://vplink.in/Apnacollege",
+    "downloadUrl": "https://arolinks.com/apnclg",
     "description": "Get all Apna College paid courses for free! Download the latest modded APK for 2026 with unlocked Delta 3.0, DSA, Java & Web Development courses. No subscription required. All premium features activated, ads removed, offline video downloads enabled.",
-    "features": [
-      "Delta 3.0 (DSA, Java, Web Dev) unlocked",
-      "All paid courses — completely free",
-      "Download videos for offline viewing",
-      "No subscription or login required",
-      "Ads fully removed",
-      "All premium features activated"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Apna College Mod APK v1.21.6 — All Courses Free (Delta 3.0, DSA, Java) 2026",
     "seoKeywords": "apna college mod apk, apna college premium unlocked apk, apna college all courses free download, apna college delta 3.0 mod, apna college paid courses free apk, apna college cracked app 2026, download apna college premium for free, apna college pro version apk, apna college DSA free, apna college Java free, apna college web dev free",
     "seoDesc": "Download Apna College Mod APK v1.21.6 — get all paid courses including Delta 3.0, DSA, Java & Web Development for free. No subscription required. All premium features unlocked. Available on As Multiverse."
@@ -353,16 +333,11 @@ window.appsData = [
       "Educational"
     ],
     "iconUrl": "https://d2bps9p1kiy4ka.cloudfront.net/5b09189f7285894d9130ccd0/67a2a82f-5eca-4804-9d47-69f05e3831d1.png",
-    "downloadUrl": "https://vplink.in/kgskhansir",
+    "downloadUrl": "https://arolinks.com/kgsss",
     "description": "Khan Global Studies (KGS) by Khan Sir is India's most popular free education app. Learn from the legendary Khan Sir with live classes, recorded video lectures, DPPs, notes and test series for SSC, Railway, Banking, UPSC, and all competitive exams. Best teacher, free education — now with all premium features unlocked.",
-    "features": [
-      "Live classes by legendary Khan Sir",
-      "Recorded video lectures — SSC, UPSC, Railway",
-      "Daily Practice Problems (DPPs)",
-      "Comprehensive notes & PDFs",
-      "Full mock test series",
-      "All premium content fully unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Khan Global Studies Mod APK v22.21.06 — Khan Sir Free Classes (Premium Unlocked) 2026",
     "seoKeywords": "Khan Global Studies mod apk, Khan Sir app free, KGS mod apk, Khan Sir premium unlocked, Khan Global Studies download, Khan Sir live classes free, Khan Sir SSC app, Khan Sir UPSC app free, KGS latest version 2026, khan sir youtube app",
     "seoDesc": "Download Khan Global Studies Mod APK v22.21.06 — study with legendary Khan Sir for free. Live classes, DPPs & test series for SSC, Railway, Banking & UPSC. 100K+ downloads. Free on As Multiverse."
@@ -379,16 +354,11 @@ window.appsData = [
       "New"
     ],
     "iconUrl": "https://i.postimg.cc/Vkm2545X/20250929-160150.jpg",
-    "downloadUrl": "https://vplink.in/vidhyakul",
+    "downloadUrl": "https://arolinks.com/vidyakul",
     "description": "VidyaKul is a comprehensive learning app for Class 9th to 12th students, JEE, NEET, AIIMS and competitive exam aspirants. Access expert video lectures, chapter-wise notes, DPPs, and full mock tests — all premium features unlocked and completely free.",
-    "features": [
-      "Class 9-12 full syllabus coverage",
-      "JEE & NEET expert video lectures",
-      "Chapter-wise notes & DPPs",
-      "AIIMS & competitive exam content",
-      "Mock tests with detailed solutions",
-      "Premium features fully unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "VidyaKul Mod APK v10.21.6 (Premium Unlocked) — Class 9-12, JEE & NEET Free 2026",
     "seoKeywords": "VidyaKul mod apk, VidyaKul premium unlocked, VidyaKul free download, VidyaKul class 9 10 11 12, VidyaKul JEE NEET, VidyaKul AIIMS, VidyaKul latest version 2026, VK mod apk, vidyakul app free",
     "seoDesc": "Download VidyaKul Mod APK v10.21.6 with all premium features unlocked. Expert video lectures, notes & mock tests for Class 9-12, JEE & NEET. 100% free on As Multiverse — no subscription needed."
@@ -405,16 +375,11 @@ window.appsData = [
       "New"
     ],
     "iconUrl": "https://i.postimg.cc/65HVCbLY/20250923-192017.jpg",
-    "downloadUrl": "https://vplink.in/kdddd",
+    "downloadUrl": "https://arolinks.com/kdllive",
     "description": "KD Live is the official learning app by KD Sir for SSC, Bank, Railway, Police, NDA, CDS, Airforce, Navy and all government competitive exams. Get live and recorded classes, DPPs, notes and test series from one of India's most trusted educators — now with all premium features unlocked.",
-    "features": [
-      "Live & recorded classes by KD Sir",
-      "SSC CGL, CHSL, MTS preparation",
-      "Banking, Railway & Police exam content",
-      "NDA, CDS, Airforce & Navy prep",
-      "DPPs, notes & mock test series",
-      "All premium content unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "KD Live Mod APK v10.21.6 — KD Sir Free Classes for SSC, Bank & Railway 2026",
     "seoKeywords": "KD Live mod apk, KD Sir app free, KD Live premium unlocked, KD Sir SSC classes free, KD Live download, KD Sir bank exam free, KD Live Railway classes, KD Sir NDA CDS free, KD mod apk 2026",
     "seoDesc": "Download KD Live Mod APK v10.21.6 — study with KD Sir for SSC, Banking, Railway, NDA & Police exams. Live classes, DPPs & mock tests, all premium unlocked. Free on As Multiverse."
@@ -431,16 +396,11 @@ window.appsData = [
       "New"
     ],
     "iconUrl": "https://i.ibb.co/9kSMLvKQ/x.jpg",
-    "downloadUrl": "https://vplink.in/edbaba",
+    "downloadUrl": "https://arolinks.com/edbaba",
     "description": "Education Baba is the best app for Bihar Board Class 11th & 12th students. Get expert video lectures, chapter-wise notes, BSEB model papers, and practice tests for Physics, Chemistry, Maths and Biology — completely free with all premium features unlocked.",
-    "features": [
-      "Bihar Board Class 11th & 12th syllabus",
-      "Expert video lectures for PCM & PCB",
-      "BSEB model papers & previous years",
-      "Chapter-wise notes & solutions",
-      "Practice tests with answer keys",
-      "Premium content fully unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Education Baba Mod APK v10.21.6 — Bihar Board Class 11 & 12 Free Study App 2026",
     "seoKeywords": "Education Baba mod apk, Education Baba Bihar Board, Education Baba class 11 12 free, Education Baba premium unlocked, BSEB app free, Bihar Board study app, Education Baba download 2026, EB mod apk, bihar board app free",
     "seoDesc": "Download Education Baba Mod APK v10.21.6 — India's best app for Bihar Board Class 11 & 12. Expert lectures, BSEB model papers & notes for PCM & PCB. Premium unlocked. Free on As Multiverse."
@@ -457,16 +417,11 @@ window.appsData = [
       "Popular"
     ],
     "iconUrl": "https://i.ibb.co/60cF3WS2/x.jpg",
-    "downloadUrl": "https://vplink.in/selectionway",
+    "downloadUrl": "https://arolinks.com/scway",
     "description": "Selection Way is a powerful online learning platform for SSC, Banking, Railway, Police and other government competitive exams. Get structured courses, expert video lectures, chapter-wise DPPs, notes and full mock test series — all premium features unlocked and completely free.",
-    "features": [
-      "Structured courses for govt exams",
-      "Expert video lectures — SSC & Banking",
-      "Chapter-wise DPPs & notes",
-      "Railway & Police exam content",
-      "Full mock test series with solutions",
-      "All premium features unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Selection Way Mod APK v11.21.6 (Premium Unlocked) — Govt Exam Prep Free 2026",
     "seoKeywords": "Selection Way mod apk, Selection Way premium unlocked, Selection Way SSC banking free, Selection Way download 2026, SW mod apk, selection way competitive exam, selection way latest version, selection way free app",
     "seoDesc": "Download Selection Way Mod APK v11.21.6 with all premium features unlocked. Expert courses for SSC, Banking, Railway & Police exams. Trusted by 30K+ students. Completely free on As Multiverse."
@@ -504,16 +459,11 @@ window.appsData = [
       "New"
     ],
     "iconUrl": "https://i.ibb.co/qLdK3Q1d/x.jpg",
-    "downloadUrl": "https://vplink.in/studyiq",
+    "downloadUrl": "https://arolinks.com/studyiq",
     "description": "Study IQ Education is India's most loved education platform for UPSC, SSC, Banking, Teaching and all competitive exam preparation. Get access to expert video lectures, current affairs, mock tests and comprehensive study material from Study IQ's renowned faculty — all premium features unlocked.",
-    "features": [
-      "UPSC, SSC & Banking expert courses",
-      "Daily current affairs updates",
-      "Teaching exam preparation (CTET, TET)",
-      "Comprehensive video lectures",
-      "Mock tests & previous year papers",
-      "All premium content fully unlocked"
-    ],
+    "showDownload": true,
+    "showStudyNow": false,
+    "studyNowUrl": "",
     "seoTitle": "Study IQ Mod APK v2.21.6 (Premium Unlocked) — UPSC, SSC & Banking Free 2026",
     "seoKeywords": "Study IQ mod apk, Study IQ premium unlocked, Study IQ free download, Study IQ UPSC SSC, Study IQ education app, SIQ mod apk 2026, study iq current affairs free, study iq banking teaching exam, study iq latest version",
     "seoDesc": "Download Study IQ Mod APK v2.21.6 — India's most loved platform for UPSC, SSC, Banking & Teaching exams. Expert video lectures, current affairs & mock tests, all premium unlocked. Free on As Multiverse."
