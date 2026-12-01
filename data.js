@@ -1,5 +1,92 @@
-window.lastUpdated = "7/25/2026, 11:22:22 PM";
+window.lastUpdated = "11/7/2026, 12:57:00 PM";
 window.appsData = [
+  {
+    "id": "vibraant",
+    "name": "Vibraant",
+    "developer": "Vibrant Academy",
+    "version": "v4.1.0",
+    "size": "32 MB",
+    "downloads": "250K+",
+    "tags": [
+      "New",
+      "Educational",
+      "Popular"
+    ],
+    "iconUrl": "vibrant.png",
+    "downloadUrl": "https://asmultiverse.website/vibrante/",
+    "description": "⚡ Welcome to Vibraant – Believe in Excellence!\n\nVibraant brings Kota's legendary teaching methodology directly to your device. Specially designed for students preparing for JEE Main, JEE Advanced, and NEET, Vibraant offers comprehensive study modules, problem-solving techniques, and conceptual clarity from Kota's master educators.\n\nKey Features:\n\n✅ Top Kota Faculty Video Lectures & Concept Masterclasses\n✅ Intensive JEE Main & Advanced Problem-Solving Batches\n✅ Daily Practice Problems (DPPs) with Video Solutions\n✅ All India Test Series (AITS) with Detailed Analytics\n✅ Complete NCERT & Competitive Level Study Notes\n✅ 24x7 Dedicated Doubt Resolution\n✅ Physics, Chemistry & Mathematics Specialized Modules\n\nPerfect For:\n\n🎯 JEE Main & Advanced Aspirants (Class 11, 12 & Droppers)\n🩺 NEET Medical Aspirants\n🏆 Olympiad & Foundation Students\n\nElevate your preparation with Vibraant and secure your seat in top IITs and NITs!",
+    "showDownload": true,
+    "showStudyNow": true,
+    "studyNowUrl": "https://asmultiverse.website/vibrante/",
+    "seoTitle": "Vibraant – Believe in Excellence | JEE & NEET Preparation Platform",
+    "seoKeywords": "vibraant, vibrant academy, vibrant kota, vibrant app, jee advanced preparation, jee main 2026, neet preparation, kota coaching, iit jee notes, dpps, mock tests, AS Multiverse",
+    "seoDesc": "Study with Vibraant on As Multiverse. Access Kota's top faculty lectures, JEE Advanced problem-solving modules, DPPs, and comprehensive test series."
+  },
+  {
+    "id": "rwa-x",
+    "name": "RWA-X",
+    "developer": "Rojgar with AS Multiverse",
+    "version": "v5.0.1",
+    "size": "26 MB",
+    "downloads": "1M+",
+    "tags": [
+      "New",
+      "Educational",
+      "Popular"
+    ],
+    "iconUrl": "rwax.png",
+    "downloadUrl": "https://asmultiverse.website/rwax/",
+    "description": "🇮🇳 Welcome to RWA-X – Learn, Practice, Excel!\n\nPowered by Rojgar with AS Multiverse, RWA-X is the ultimate preparation platform for government and competitive exams in India. Dedicated to empowering students from every corner of India to crack their dream government exams.\n\nKey Features:\n\n✅ Comprehensive Batches by Rojgar with AS Multiverse & Expert Faculty\n✅ SSC Exams (CGL, CHSL, GD, MTS, CPO)\n✅ State Police Exams (UP Police, Delhi Police, MP Police, Bihar Police)\n✅ Railway & Defense Exams (RRB NTPC, Group D, NDA, CDS, Air Force)\n✅ Daily Free Mock Tests & Speed Quizzes\n✅ Hand-written Class Notes & High Quality PDFs\n✅ Real-time All India Rank (AIR) & Performance Tracking\n✅ Downloadable Classes for Seamless Offline Study\n\nPerfect For:\n\n👮 State Police & SSC Aspirants\n🚆 Railway & Defense Aspirants\n🏛️ Central & State Government Job Candidates\n\nStart your journey with RWA-X and fulfill your dream of wearing the uniform!",
+    "showDownload": true,
+    "showStudyNow": true,
+    "studyNowUrl": "https://asmultiverse.website/rwax/",
+    "seoTitle": "RWA-X – Learn Practice Excel | Rojgar with AS Multiverse",
+    "seoKeywords": "rwa x, rwax, rojgar with as multiverse, rwa as multiverse, ssc gd 2026, up police constable, rwa mock test, free govt exam preparation, delhi police, rrb ntpc, rwa pdf notes, AS Multiverse",
+    "seoDesc": "Download RWA-X by Rojgar with AS Multiverse on As Multiverse. Learn, practice, and excel in SSC, UP Police, Railway, and State government exams with expert batches and test series."
+  },
+  {
+    "id": "master-sahab",
+    "name": "Master Sahab",
+    "developer": "Master Sahab Education",
+    "version": "v2.4.0",
+    "size": "22 MB",
+    "downloads": "100K+",
+    "tags": [
+      "New",
+      "Educational"
+    ],
+    "iconUrl": "mastersahab.png",
+    "downloadUrl": "https://asmultiverse.website/mastersahab/",
+    "description": "🎓 Welcome to Master Sahab – Your Personal Digital Classroom!\n\nMaster Sahab is an intuitive and comprehensive educational platform crafted for students aiming for academic excellence. Offering streamlined course content, smart revision materials, and interactive video lessons to make learning simple and accessible.\n\nKey Features:\n\n✅ Structured Video Lectures with Step-by-Step Explanations\n✅ Chapter-wise Summary Notes & Quick Formula Sheets\n✅ Extensive Question Bank with Detailed Model Answers\n✅ Practice Quizzes & Periodic Mock Tests\n✅ Smart Doubt Clearance Support\n✅ User-Friendly, Clean & Ad-Free Learning Experience\n✅ Low Data Mode for Smooth Streaming\n\nPerfect For:\n\n📚 Board Exam Candidates (Class 9th to 12th)\n📖 Foundation & Competitive Aspirants\n💡 Self-Study & Concept Building Students\n\nStudy smarter, revise faster, and score higher with Master Sahab!",
+    "showDownload": true,
+    "showStudyNow": true,
+    "studyNowUrl": "https://asmultiverse.website/mastersahab/",
+    "seoTitle": "Master Sahab – Digital Learning & Board Exam Prep Platform",
+    "seoKeywords": "master sahab, master shahab, master sahab app, master sahab education, board exam prep, class 10 notes, class 12 study material, online learning platform, free educational app, AS Multiverse",
+    "seoDesc": "Access Master Sahab on As Multiverse. Smart video lectures, comprehensive chapter notes, and mock tests for board exams and conceptual foundation."
+  },
+  {
+    "id": "science-and-fun",
+    "name": "Science and Fun",
+    "developer": "Ashu Ghai",
+    "version": "v3.2.0",
+    "size": "28 MB",
+    "downloads": "500K+",
+    "tags": [
+      "New",
+      "Educational",
+      "Popular"
+    ],
+    "iconUrl": "science-and-fun.png",
+    "downloadUrl": "https://asmultiverse.website/sf/",
+    "description": "🎯 Welcome to Science and Fun – India's 1st Learn Practically Online Platform!\n\nCreated by Ashu Ghai (Ashu Sir) and team, Science and Fun makes learning science, commerce, and mathematics super easy, engaging, and practical for school students and competitive exam aspirants.\n\nWhether you are preparing for CBSE Class 9, 10, 11, or 12 Board Exams, or CUET & Foundation courses, Science and Fun provides you everything you need in one place.\n\nFeatures\n\n✅ Live & Interactive Hybrid Classes\n✅ Practical Science Experiments & Visual Demonstrations\n✅ Chapter-wise NCERT Solutions, Notes & DPPs\n✅ Instant Doubt Resolution ('Ask a Doubt' Feature)\n✅ Offline Video Lectures Mode\n✅ Educational Shorts for Quick Concept Revision\n✅ Full Syllabus Mock Tests & Sample Papers\n✅ Dedicated Batches for Class 9th, 10th, 11th & 12th\n\nPerfect For\n\n🔬 Class 9 & 10 Students (Science & Maths Foundation)\n🧪 Class 11 & 12 Science Stream (Physics, Chemistry, Maths, Biology)\n📊 Class 11 & 12 Commerce Stream\n🎓 CUET & Board Exam Aspirants\n\nLearn practically with fun and master your concepts with Science and Fun!",
+    "showDownload": true,
+    "showStudyNow": true,
+    "studyNowUrl": "https://asmultiverse.website/sf/",
+    "seoTitle": "Science and Fun by Ashu Sir – Free Classes, Notes & Board Exam Prep",
+    "seoKeywords": "science and fun, science and fun app, ashu sir, ashu ghai, science and fun web, science and fun online, science and fun class 10, science and fun class 9, science and fun class 11, science and fun class 12, cbse board preparation, practical science experiments, free online education, AS Multiverse",
+    "seoDesc": "Learn practically with Science and Fun by Ashu Sir on As Multiverse. Access live classes, practical experiment videos, chapter notes, NCERT solutions and sample papers for Class 9-12 CBSE."
+  },
   {
     "id": "bookflow",
     "name": "Book Flow",

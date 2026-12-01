@@ -610,6 +610,32 @@
             });
         });
     </script>
+
+    <!-- Mobile Sticky Bottom Anchor Ad (100% Mobile Viewability) -->
+    <div id="asMainMobileAnchor" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:99999; background:rgba(15,23,42,0.96); backdrop-filter:blur(8px); border-top:1px solid rgba(255,255,255,0.12); padding:4px 0; text-align:center; box-shadow:0 -4px 20px rgba(0,0,0,0.5);">
+        <div style="display:flex; justify-content:space-between; align-items:center; max-width:420px; margin:0 auto; padding:0 12px 2px;">
+            <span style="font-size:9px; color:#94a3b8; font-weight:bold; letter-spacing:0.6px;">SPONSORED</span>
+            <button onclick="document.getElementById('asMainMobileAnchor').style.display='none'" style="background:none; border:none; color:#cbd5e1; font-size:16px; font-weight:bold; cursor:pointer; padding:0 6px;">✕</button>
+        </div>
+        <div style="display:flex; justify-content:center; max-height:100px; overflow:hidden;">
+            <ins class="adsbygoogle"
+                 style="display:inline-block;width:320px;height:50px"
+                 data-ad-client="ca-pub-6608561504651468"
+                 data-ad-slot="3707862948"></ins>
+            <script>
+                 try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch(e) {}
+            </script>
+        </div>
+    </div>
+    <script>
+        (function() {
+            if (window.innerWidth < 1024) {
+                var el = document.getElementById('asMainMobileAnchor');
+                if (el) el.style.display = 'block';
+            }
+        })();
+    </script>
+
 </body>
 
 </html>

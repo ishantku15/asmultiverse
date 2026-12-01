@@ -55,6 +55,54 @@
 
   <!-- ══ APP DETAIL PAGES ════════════════════════════════════ -->
 
+  <!-- Vibraant -->
+  <url>
+    <loc>https://asmultiverse.in/details.html?id=vibraant</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://asmultiverse.in/vibrant.png</image:loc>
+      <image:title>Vibraant App Icon</image:title>
+    </image:image>
+  </url>
+
+  <!-- RWA-X (Rojgar with AS Multiverse) -->
+  <url>
+    <loc>https://asmultiverse.in/details.html?id=rwa-x</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://asmultiverse.in/rwax.png</image:loc>
+      <image:title>RWA-X App Icon</image:title>
+    </image:image>
+  </url>
+
+  <!-- Master Sahab -->
+  <url>
+    <loc>https://asmultiverse.in/details.html?id=master-sahab</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://asmultiverse.in/mastersahab.png</image:loc>
+      <image:title>Master Sahab App Icon</image:title>
+    </image:image>
+  </url>
+
+  <!-- Science and Fun (Ashu Sir) -->
+  <url>
+    <loc>https://asmultiverse.in/details.html?id=science-and-fun</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://asmultiverse.in/science-and-fun.png</image:loc>
+      <image:title>Science and Fun App Icon</image:title>
+    </image:image>
+  </url>
+
   <!-- AS Multiverse (flagship) -->
   <url>
     <loc>https://asmultiverse.in/details.html?id=as-multiverse</loc>

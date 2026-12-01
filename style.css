@@ -997,10 +997,10 @@ footer {
 /* AdSense In-Feed Styles */
 .ad-container {
     display: none;
-    /* Hidden by default on desktop — sidebar ads handle desktop */
+    /* Hidden by default on desktop â€” sidebar ads handle desktop */
 }
 
-/* Mobile Ad Styles — in-feed ads only show on mobile */
+/* Mobile Ad Styles â€” in-feed ads only show on mobile */
 @media (max-width: 768px) {
     .ad-container {
         display: block;
@@ -1866,7 +1866,7 @@ body {
 }
 
 .seo-text ul li::before {
-    content: '✓';
+    content: 'âœ“';
     position: absolute;
     left: 0;
     color: var(--success);
@@ -2765,7 +2765,7 @@ body {
 }
 
 .premium-seo-content ul li::before {
-    content: '•';
+    content: 'â€¢';
     color: #7b4dff;
     font-size: 1.5rem;
     position: absolute;
@@ -2956,7 +2956,7 @@ body {
     border: 1px solid rgba(255,255,255,0.05);
 }
 
-@media (min-width: 1350px) {
+@media (min-width: 1200px) {
     .desktop-ad-left, .desktop-ad-right {
         display: block;
     }
@@ -3159,3 +3159,672 @@ body {
     font-weight: 600;
 }
 
+
+/* ============================================
+   UI IMPROVEMENTS v2.0 â€” November 2026
+   ============================================ */
+
+/* --- Improved Hero Section --- */
+.premium-index-hero {
+    background: radial-gradient(ellipse at 20% 50%, rgba(123, 77, 255, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 50%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at center, #1a1a3a 0%, #11141d 100%) !important;
+    padding: 5rem 2rem 6rem !important;
+    border-radius: 0 0 48px 48px !important;
+    position: relative;
+}
+
+.premium-index-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 10%;
+    right: 10%;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #7b4dff, #00d4ff, #7b4dff, transparent);
+    border-radius: 2px;
+    opacity: 0.6;
+}
+
+.premium-hero-title {
+    font-size: 3.8rem !important;
+    font-weight: 900 !important;
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 40%, #7b4dff 60%, #00d4ff 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    letter-spacing: -1.5px !important;
+    line-height: 1.15 !important;
+    text-shadow: none !important;
+}
+
+.premium-hero-tagline {
+    font-size: 1.15rem !important;
+    color: rgba(255, 255, 255, 0.65) !important;
+    max-width: 700px !important;
+    line-height: 1.7 !important;
+    letter-spacing: 0.2px;
+}
+
+.premium-hero-tagline strong {
+    color: #c4b5fd !important;
+    font-weight: 600;
+}
+
+/* --- Improved Search Bar --- */
+.premium-search-input {
+    padding: 1.3rem 1.5rem 1.3rem 3.8rem !important;
+    border: 2px solid rgba(123, 77, 255, 0.2) !important;
+    background: rgba(0, 0, 0, 0.5) !important;
+    font-size: 1.05rem !important;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.premium-search-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+    font-weight: 400;
+}
+
+.premium-search-input:focus {
+    border-color: #7b4dff !important;
+    box-shadow: 0 0 0 4px rgba(123, 77, 255, 0.15), 0 8px 32px rgba(123, 77, 255, 0.2) !important;
+    background: rgba(0, 0, 0, 0.7) !important;
+    transform: scale(1.02);
+}
+
+/* --- Improved Filter Buttons --- */
+.premium-filter-btn {
+    padding: 0.7rem 1.6rem !important;
+    border-radius: 12px !important;
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.08) !important;
+    background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.premium-filter-btn:hover {
+    background: rgba(123, 77, 255, 0.12) !important;
+    border-color: rgba(123, 77, 255, 0.3) !important;
+    color: #c4b5fd !important;
+    transform: translateY(-2px);
+}
+
+.premium-filter-btn.active {
+    background: linear-gradient(135deg, #7b4dff, #6d28d9) !important;
+    border-color: transparent !important;
+    color: white !important;
+    box-shadow: 0 4px 20px rgba(123, 77, 255, 0.45) !important;
+    transform: translateY(-2px);
+}
+
+/* --- Improved App Cards --- */
+.app-card {
+    border-radius: 20px !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    background: linear-gradient(160deg, rgba(30, 28, 55, 0.85) 0%, rgba(17, 15, 35, 0.95) 100%) !important;
+    backdrop-filter: blur(16px) !important;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+.app-card:hover {
+    transform: translateY(-10px) scale(1.015) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(123, 77, 255, 0.15) !important;
+    border-color: rgba(123, 77, 255, 0.25) !important;
+}
+
+.app-banner-container {
+    height: 200px !important;
+    position: relative !important;
+    overflow: hidden !important;
+    background: linear-gradient(135deg, #1a1a3e, #0d0b21) !important;
+}
+
+.app-banner {
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.app-card:hover .app-banner {
+    transform: scale(1.08) !important;
+}
+
+.tag-badge {
+    background: rgba(0, 0, 0, 0.7) !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    font-size: 0.68rem !important;
+    padding: 5px 12px !important;
+    border-radius: 8px !important;
+    letter-spacing: 1px;
+}
+
+.tag-badge.popular {
+    background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+    border: none !important;
+}
+
+/* App Card Content */
+.app-title-centered {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.3px;
+    line-height: 1.3;
+}
+
+.app-subtitle-centered {
+    font-size: 0.82rem !important;
+    color: rgba(255, 255, 255, 0.45) !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* Card description preview */
+.app-desc-preview {
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.4);
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    padding: 0 0.5rem;
+}
+
+/* Card meta info (downloads, size) */
+.app-card-meta {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+    padding: 0.6rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.app-card-meta span {
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.app-card-meta i {
+    font-size: 0.65rem;
+    color: #7b4dff;
+}
+
+/* Improved Action Buttons */
+.action-buttons-row {
+    gap: 8px !important;
+    padding: 0 0.5rem;
+}
+
+.btn-explore {
+    background: linear-gradient(135deg, #3b82f6, #2563eb) !important;
+    border-radius: 12px !important;
+    font-size: 0.75rem !important;
+    padding: 0.75rem 0.5rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px;
+    border: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-explore:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4) !important;
+    transform: translateY(-2px) !important;
+}
+
+.btn-enroll {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    font-size: 0.75rem !important;
+    padding: 0.75rem 0.5rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease !important;
+}
+
+.btn-enroll:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* --- Skeleton Loading State --- */
+.skeleton-card {
+    background: linear-gradient(160deg, rgba(30, 28, 55, 0.85) 0%, rgba(17, 15, 35, 0.95) 100%);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.skeleton-banner {
+    height: 200px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.03) 75%);
+    background-size: 200% 100%;
+    animation: skeletonShimmer 1.5s infinite;
+}
+
+.skeleton-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.skeleton-title {
+    width: 60%;
+    height: 16px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.05) 25%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.05) 75%);
+    background-size: 200% 100%;
+    animation: skeletonShimmer 1.5s infinite;
+}
+
+.skeleton-subtitle {
+    width: 40%;
+    height: 12px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.04) 75%);
+    background-size: 200% 100%;
+    animation: skeletonShimmer 1.5s infinite;
+    animation-delay: 0.2s;
+}
+
+.skeleton-buttons {
+    width: 90%;
+    height: 40px;
+    border-radius: 12px;
+    margin-top: 0.5rem;
+    background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.07) 50%, rgba(255,255,255,0.03) 75%);
+    background-size: 200% 100%;
+    animation: skeletonShimmer 1.5s infinite;
+    animation-delay: 0.4s;
+}
+
+@keyframes skeletonShimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* --- Scroll to Top Button --- */
+.scroll-to-top {
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #7b4dff, #6d28d9);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(123, 77, 255, 0.4);
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(123, 77, 255, 0.5);
+}
+
+/* --- Improved Details Page Hero --- */
+.premium-detail-hero {
+    height: auto !important;
+    min-height: 300px !important;
+    padding: 4rem 3rem !important;
+    border-radius: 0 0 32px 32px !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.premium-detail-hero .hero-backdrop {
+    filter: blur(40px) brightness(0.3) saturate(1.5) !important;
+    transform: scale(1.3) !important;
+}
+
+.premium-detail-hero .hero-overlay {
+    background: linear-gradient(180deg, rgba(13, 11, 33, 0.3) 0%, rgba(13, 11, 33, 0.95) 100%) !important;
+}
+
+.hero-icon {
+    width: 130px !important;
+    height: 130px !important;
+    border-radius: 28px !important;
+    border: 3px solid rgba(255, 255, 255, 0.15) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5) !important;
+    transition: transform 0.4s ease !important;
+}
+
+.hero-icon:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.hero-title {
+    font-size: 2.6rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px !important;
+    background: linear-gradient(to right, #ffffff, #e0d4ff) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+.hero-developer {
+    color: rgba(255, 255, 255, 0.55) !important;
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+}
+
+/* Improved Meta Grid */
+.premium-meta-grid {
+    background: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 20px !important;
+    margin: 0 !important;
+}
+
+.premium-meta-grid .meta-item {
+    padding: 1.8rem 1rem !important;
+}
+
+.premium-meta-grid .meta-icon {
+    font-size: 1.4rem !important;
+    color: #7b4dff !important;
+    margin-bottom: 0.6rem !important;
+    background: rgba(123, 77, 255, 0.1);
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.premium-meta-grid .meta-label {
+    font-size: 0.72rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.2px !important;
+    color: rgba(255, 255, 255, 0.4) !important;
+    margin: 0.3rem 0 !important;
+}
+
+.premium-meta-grid .meta-value {
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: white !important;
+}
+
+/* Improved Action Buttons on Details */
+.premium-action-bar {
+    padding: 2rem 2.5rem !important;
+    gap: 1rem !important;
+    background: rgba(0, 0, 0, 0.15) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.04) !important;
+}
+
+.btn-premium-study {
+    border-radius: 16px !important;
+    padding: 1rem 2.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.3px !important;
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+    box-shadow: 0 6px 24px rgba(59, 130, 246, 0.35) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-premium-study:hover {
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow: 0 10px 32px rgba(59, 130, 246, 0.5) !important;
+}
+
+.btn-premium-download {
+    border-radius: 16px !important;
+    padding: 1rem 2.5rem !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    background: linear-gradient(135deg, #7b4dff, #6d28d9) !important;
+    box-shadow: 0 6px 24px rgba(123, 77, 255, 0.35) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-premium-download:hover {
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow: 0 10px 32px rgba(123, 77, 255, 0.5) !important;
+}
+
+.btn-how-to-download-small {
+    border-radius: 16px !important;
+    padding: 1rem 2rem !important;
+    font-size: 0.95rem !important;
+}
+
+/* Improved Description Content */
+.premium-detail-content {
+    padding: 2.5rem !important;
+}
+
+.description-content {
+    line-height: 1.85 !important;
+    color: rgba(255, 255, 255, 0.75) !important;
+    font-size: 1rem !important;
+    white-space: pre-line;
+}
+
+/* Improved Related Apps Cards */
+.related-card {
+    background: rgba(255, 255, 255, 0.025) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 16px !important;
+    padding: 1.3rem !important;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.related-card:hover {
+    background: rgba(123, 77, 255, 0.08) !important;
+    border-color: rgba(123, 77, 255, 0.2) !important;
+    transform: translateY(-4px) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important;
+}
+
+.related-card-inner img {
+    border-radius: 14px !important;
+    border: 2px solid rgba(255, 255, 255, 0.08) !important;
+    transition: transform 0.3s ease;
+}
+
+.related-card:hover .related-card-inner img {
+    transform: scale(1.05);
+}
+
+/* --- Improved SEO Content Section --- */
+.premium-seo-content {
+    background: linear-gradient(160deg, rgba(22, 20, 42, 0.9), rgba(13, 11, 33, 0.95)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    border-radius: 24px !important;
+    padding: 3.5rem !important;
+}
+
+.premium-seo-content h2 {
+    font-size: 1.8rem !important;
+    background: linear-gradient(135deg, #fff, #c4b5fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.premium-seo-content h3 {
+    font-size: 1.3rem !important;
+    color: #e0d4ff !important;
+}
+
+/* --- Improved Footer --- */
+.footer {
+    background: linear-gradient(180deg, rgba(13, 11, 33, 0.95) 0%, rgba(5, 3, 15, 1) 100%) !important;
+    border-top: 1px solid rgba(123, 77, 255, 0.15) !important;
+    margin-top: 0 !important;
+}
+
+.footer-content {
+    padding: 4rem 2rem 2rem !important;
+}
+
+.footer-heading {
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.3px;
+    position: relative;
+    padding-bottom: 0.8rem;
+}
+
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 32px;
+    height: 3px;
+    background: linear-gradient(90deg, #7b4dff, #00d4ff);
+    border-radius: 2px;
+}
+
+/* --- Section Title Improvements --- */
+.section-title {
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, #fff, #c4b5fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-description {
+    color: rgba(255, 255, 255, 0.5) !important;
+    font-size: 1rem !important;
+}
+
+/* --- App Card Entry Animation --- */
+.app-card.animate-in {
+    animation: cardSlideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes cardSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* --- Mobile Responsive Improvements --- */
+@media (max-width: 768px) {
+    .premium-hero-title {
+        font-size: 2.4rem !important;
+    }
+    
+    .premium-hero-tagline {
+        font-size: 0.95rem !important;
+    }
+    
+    .premium-index-hero {
+        padding: 3.5rem 1.5rem 4rem !important;
+        border-radius: 0 0 28px 28px !important;
+    }
+    
+    .premium-search-input {
+        font-size: 0.95rem !important;
+    }
+    
+    .premium-filters {
+        gap: 0.6rem !important;
+        margin: 2rem 0 !important;
+        padding: 0 0.5rem;
+    }
+    
+    .premium-filter-btn {
+        padding: 0.55rem 1.1rem !important;
+        font-size: 0.8rem !important;
+    }
+    
+    .scroll-to-top {
+        bottom: 90px;
+        right: 16px;
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+    }
+    
+    .hero-title {
+        font-size: 2rem !important;
+    }
+    
+    .hero-icon {
+        width: 100px !important;
+        height: 100px !important;
+        border-radius: 22px !important;
+    }
+    
+    .premium-action-bar {
+        padding: 1.5rem !important;
+    }
+    
+    .premium-detail-content {
+        padding: 1.5rem !important;
+    }
+    
+    .premium-seo-content {
+        padding: 2rem 1.2rem !important;
+        border-radius: 16px !important;
+    }
+    
+    .app-banner-container {
+        height: 170px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .premium-hero-title {
+        font-size: 1.9rem !important;
+    }
+    
+    .app-card-meta {
+        gap: 0.8rem;
+    }
+}
+
+/* --- Smooth Page Transitions --- */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- Selection Color --- */
+::selection {
+    background: rgba(123, 77, 255, 0.3);
+    color: #fff;
+}
