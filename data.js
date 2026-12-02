@@ -164,7 +164,7 @@ window.appsData = [
     "description": "Download NextTopper Mod APK v24.12.2 with Premium Unlocked & No Ads. Access all study material, live classes, and mock tests for JEE, NEET & Board exam preparation completely free. No login required.",
     "showDownload": true,
     "showStudyNow": true,
-    "studyNowUrl": "https://nexttoppers.asmultiverse.in/",
+    "studyNowUrl": "https://nt.asmultiverses.in/",
     "seoTitle": "NextTopper Mod APK v24.12.2 (Premium Unlocked, No Ads) Free Download 2026",
     "seoKeywords": "NextTopper mod apk, NextTopper premium unlocked, download NextTopper mod, NextTopper latest version 2026, NextTopper no ads, NextTopper free study app, NextTopper hack apk, NextTopper apk free download, NextTopper JEE NEET mod",
     "seoDesc": "Download NextTopper Mod APK v24.12.2 with Premium Unlocked & No Ads. Access live classes, mock tests & full study material for JEE & NEET — 100% free on As Multiverse. No subscription required."
@@ -185,7 +185,7 @@ window.appsData = [
     "description": "Next Toppers is India's premier learning app for JEE, NEET, SSC, Board exam and competitive exam preparation. Get access to expert video lectures, comprehensive study material, practice tests and DPPs from top educators. Now with all premium features unlocked.",
     "showDownload": true,
     "showStudyNow": true,
-    "studyNowUrl": "https://nexttoppers.asmultiverse.in/",
+    "studyNowUrl": "https://nt.asmultiverses.in/",
     "seoTitle": "Next Toppers Mod APK v15.21.6 (Premium Unlocked) Free Download 2026 — As Multiverse",
     "seoKeywords": "next toppers mod apk, next toppers premium unlocked, next toppers app free download, next toppers JEE NEET, next toppers latest version 2026, NT mod apk, next toppers no ads, next toppers study app free, download next toppers app",
     "seoDesc": "Download Next Toppers Mod APK v15.21.6 with all premium features unlocked. Access expert video lectures, DPPs & mock tests for JEE, NEET & SSC — completely free on As Multiverse."
