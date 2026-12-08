@@ -143,7 +143,7 @@ window.appsData = [
     "description": "AS Multiverse is your one-stop educational app store. Download free educational apps for JEE, NEET, SSC, Banking, Railway and competitive exam preparation. Access video lectures, notes, test series and study materials from India's top educators — all in one place. Trusted by 100K+ students across India.",
     "showDownload": true,
     "showStudyNow": true,
-    "studyNowUrl": "https://pw.asmultiverse.website",
+    "studyNowUrl": "https://pw.sarkarkiiresult.online/",
     "seoTitle": "AS Multiverse v5.02.7 — Free Educational Apps for JEE, NEET & Competitive Exams",
     "seoKeywords": "as multiverse, asmultiverse, as multiverse app, as multiverse store, asmultiverse.com, as multiverse website, as multiverse download, educational apps free, jee neet preparation app, competitive exam app, as multiverse 2026",
     "seoDesc": "Download AS Multiverse v5.02.7 — access 12+ free educational apps for JEE, NEET, SSC & competitive exams. Video lectures, notes & test series. Trusted by 100K+ students at asmultiverse.in."
@@ -164,7 +164,7 @@ window.appsData = [
     "description": "Download NextTopper Mod APK v24.12.2 with Premium Unlocked & No Ads. Access all study material, live classes, and mock tests for JEE, NEET & Board exam preparation completely free. No login required.",
     "showDownload": true,
     "showStudyNow": true,
-    "studyNowUrl": "https://nt.asmultiverses.in/",
+    "studyNowUrl": "https://nt.sarkarkiiresult.online/",
     "seoTitle": "NextTopper Mod APK v24.12.2 (Premium Unlocked, No Ads) Free Download 2026",
     "seoKeywords": "NextTopper mod apk, NextTopper premium unlocked, download NextTopper mod, NextTopper latest version 2026, NextTopper no ads, NextTopper free study app, NextTopper hack apk, NextTopper apk free download, NextTopper JEE NEET mod",
     "seoDesc": "Download NextTopper Mod APK v24.12.2 with Premium Unlocked & No Ads. Access live classes, mock tests & full study material for JEE & NEET — 100% free on As Multiverse. No subscription required."
@@ -442,7 +442,7 @@ window.appsData = [
     "description": "AS Multiverse is your one-stop educational app store. Download free educational apps for JEE, NEET, SSC, Banking, Railway and competitive exam preparation. Access video lectures, notes, test series and study materials from India's top educators — all in one place. Trusted by 100K+ students across India.",
     "showDownload": true,
     "showStudyNow": true,
-    "studyNowUrl": "https://pw.modgalaxy.in/",
+    "studyNowUrl": "https://pw.sarkarkiiresult.online/",
     "seoTitle": "AS Multiverse v5.02.7 — Free Educational Apps for JEE, NEET & Competitive Exams",
     "seoKeywords": "as multiverse, asmultiverse, as multiverse app, as multiverse store, asmultiverse.com, as multiverse website, as multiverse download, educational apps free, jee neet preparation app, competitive exam app, as multiverse 2026",
     "seoDesc": "Download AS Multiverse v5.02.7 — access 12+ free educational apps for JEE, NEET, SSC & competitive exams. Video lectures, notes & test series. Trusted by 100K+ students at asmultiverse.in."
