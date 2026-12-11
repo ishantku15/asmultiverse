@@ -35,11 +35,11 @@ window.appsData = [
       "Popular"
     ],
     "iconUrl": "rwax.png",
-    "downloadUrl": "https://asmultiverse.website/rwax/",
+    "downloadUrl": "https://rwa.sarkarkiiresult.online",
     "description": "🇮🇳 Welcome to RWA-X – Learn, Practice, Excel!\n\nPowered by Rojgar with AS Multiverse, RWA-X is the ultimate preparation platform for government and competitive exams in India. Dedicated to empowering students from every corner of India to crack their dream government exams.\n\nKey Features:\n\n✅ Comprehensive Batches by Rojgar with AS Multiverse & Expert Faculty\n✅ SSC Exams (CGL, CHSL, GD, MTS, CPO)\n✅ State Police Exams (UP Police, Delhi Police, MP Police, Bihar Police)\n✅ Railway & Defense Exams (RRB NTPC, Group D, NDA, CDS, Air Force)\n✅ Daily Free Mock Tests & Speed Quizzes\n✅ Hand-written Class Notes & High Quality PDFs\n✅ Real-time All India Rank (AIR) & Performance Tracking\n✅ Downloadable Classes for Seamless Offline Study\n\nPerfect For:\n\n👮 State Police & SSC Aspirants\n🚆 Railway & Defense Aspirants\n🏛️ Central & State Government Job Candidates\n\nStart your journey with RWA-X and fulfill your dream of wearing the uniform!",
     "showDownload": true,
     "showStudyNow": true,
-    "studyNowUrl": "https://asmultiverse.website/rwax/",
+    "studyNowUrl": "https://rwa.sarkarkiiresult.online",
     "seoTitle": "RWA-X – Learn Practice Excel | Rojgar with AS Multiverse",
     "seoKeywords": "rwa x, rwax, rojgar with as multiverse, rwa as multiverse, ssc gd 2026, up police constable, rwa mock test, free govt exam preparation, delhi police, rrb ntpc, rwa pdf notes, AS Multiverse",
     "seoDesc": "Download RWA-X by Rojgar with AS Multiverse on As Multiverse. Learn, practice, and excel in SSC, UP Police, Railway, and State government exams with expert batches and test series."
